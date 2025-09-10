@@ -1,0 +1,63 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1a1a1a; /* Gris oscuro casi negro */
+  color: #00ffff; /* Azul fosfo */
+  border-bottom: 2px solid #00ffff;
+  box-shadow: 0 2px 10px rgba(0, 255, 255, 0.3);
+}
+
+.nav-left .logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  filter: drop-shadow(0 0 5px #00ffff);
+}
+
+.company-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00ffff;
+  letter-spacing: 1px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: #00ffff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+.nav-link:hover {
+  background-color: #00ffff;
+  color: #000;
+  text-shadow: none;
+  box-shadow: 0 0 15px #00ffff;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav-right {
+    gap: 1rem;
+  }
+}
